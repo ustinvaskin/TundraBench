@@ -53,3 +53,8 @@ The released scorer expects a local Tundra interpreter, so this first standalone
 snapshot includes the interpreter source rather than introducing a new dependency
 on another repository after the fact.
 
+## Related Repositories
+
+- [`TundraCore`](https://github.com/ustinvaskin/TundraCore) - small interpreted language snapshot
+- [`TundraTrace`](https://github.com/ustinvaskin/TundraTrace) - trace-enabled runtime-evidence snapshot
+- [`TundraTrace-artifacts`](https://github.com/ustinvaskin/TundraTrace-artifacts) - frozen citable artifact bundle for the paper
