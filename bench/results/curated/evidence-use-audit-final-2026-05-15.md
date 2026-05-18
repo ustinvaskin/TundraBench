@@ -41,7 +41,7 @@ Coverage checks against the frozen audit plan:
 
 ## Interpretation
 
-The final audit supports the quantitative story rather than flattening it.
+The final audit adds detail to the quantitative results.
 
 - Clean evidence-consistent repairs are common in the positive slice. Examples
   include `repair_040`, `repair_041`, `repair_034`, and `repair_028`, where the
@@ -66,6 +66,6 @@ The audit reinforces the final claim:
 > support clean localization, remain unnecessary on easy tasks, be ignored, or be
 > misused through brittle downstream rewrites.
 
-This is why the paper should keep the qualitative audit alongside the final
-pass-rate tables. The pass-rate gain is real, but the behavioral categories show
-what that gain is made of.
+This is why the qualitative audit is reported alongside the final pass-rate
+tables: the aggregate gain is useful, but the label counts show the different
+behaviors underneath it.

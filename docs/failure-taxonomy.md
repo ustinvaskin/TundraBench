@@ -6,11 +6,7 @@ Date: 2026-05-14
 
 This taxonomy defines the main failure modes TundraBench should track.
 
-The core idea is:
-
-```text
-repair failure is not one thing
-```
+Repair failure is not one thing.
 
 A model can understand the bug but fail the output contract. It can produce
 valid Tundra but fail the tests. It can pass the visible test while making a

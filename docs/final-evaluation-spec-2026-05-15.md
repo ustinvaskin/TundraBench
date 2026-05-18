@@ -277,37 +277,36 @@ The final audit uses the written rubric in
 `docs/evidence-use-audit-rubric-2026-05-15.md` and is reported as a
 single-rater interpretive audit.
 
-## 11. Planned Result Tables
+## 11. Result Tables
 
-The final write-up must include at least these four operational summaries:
+The final write-up reports at least these four operational summaries:
 
 1. `condition x scoring_mode`
 2. `task x condition x scoring_mode`
 3. `model x task x condition x scoring_mode`
 4. `failure_label x model x task`
 
-It should also include:
+It also includes:
 
 5. `evidence_type x condition x scoring_mode`
 6. `bug_type x condition x scoring_mode`
 7. `difficulty x condition x scoring_mode`
 8. evidence-use audit label counts with selected examples
 
-## 12. Planned Research-Question Answer Table
+## 12. Research-Question Summary
 
-This table should be filled only after the final run, but its shape is fixed now
-so the analysis remains anchored to the study questions.
+The final analysis answers the research questions in these forms:
 
-| Research question | Planned answer form |
+| Research question | Answer form |
 | --- | --- |
 | RQ1 | Report the normalized evidence effect overall and on the value-provenance slice. |
 | RQ2 | Report where effects differ by model, bug type, evidence type, and difficulty. |
 | RQ3 | Report the strict-normalized gap and identify which models/tasks drive it. |
 | RQ4 | Report qualitative label counts and a few paired examples of use, non-need, misuse, and ignoring. |
 
-## 13. Stop Rules
+## 13. Freeze Boundary
 
-Stop expanding the study once all of the following are true:
+The frozen study stops at the following boundary:
 
 1. the benchmark contains the frozen 36-task mix;
 2. the three-model final run is complete;
@@ -315,18 +314,3 @@ Stop expanding the study once all of the following are true:
 4. the 30-repair qualitative audit is complete;
 5. the research-question answer table can be filled without inventing new
    metrics or new prompt conditions.
-
-Do not add before the frozen final run:
-
-- extra models;
-- extra prompt variants;
-- interactive loops;
-- agentic repair systems;
-- real-language transfer benchmarks;
-- complex automatic trace-use detection;
-- large statistical machinery beyond what the study actually needs.
-
-## 14. Immediate Next Work
-
-1. Run one small validation smoke over the completed 36-task set.
-2. Execute the fixed final run exactly as specified above.
