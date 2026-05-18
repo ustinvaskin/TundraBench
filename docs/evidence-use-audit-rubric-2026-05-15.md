@@ -68,31 +68,8 @@ Optional secondary labels may capture failure texture:
 - `protocol_or_syntax_failure`
 - `unchanged_wrong_source`
 
-## Inter-Rater Plan
+## Rater Scope
 
-If a second rater is available before the paper version:
-
-1. independently label at least 10 of the 30 final-audit repairs;
-2. hide the first rater's labels during the second pass;
-3. compute Cohen's kappa for the five primary labels;
-4. reconcile disagreements only after agreement is recorded;
-5. report the agreement score and the final reconciled label counts.
-
-If a second rater is not available, the paper must state that the audit is
-single-rater and interpretive.
-
-## Reporting Rule
-
-Use wording such as:
-
-```text
-consistent with evidence use
-appears to ignore the evidence
-appears to misuse the evidence
-```
-
-Avoid:
-
-```text
-the model definitely used the evidence
-```
+The released final audit is single-rater and interpretive. The labels summarize
+observable repair behavior under the rubric above; they do not claim direct
+access to hidden model reasoning.

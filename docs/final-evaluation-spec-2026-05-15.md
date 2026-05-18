@@ -274,21 +274,8 @@ unclear
 ```
 
 The final audit uses the written rubric in
-`docs/evidence-use-audit-rubric-2026-05-15.md`. If a second rater is
-available, at least 10 repairs are independently double-labeled and agreement
-is reported before reconciliation.
-
-Audit language must remain interpretive:
-
-```text
-consistent with evidence use
-```
-
-not:
-
-```text
-the model definitely used the evidence
-```
+`docs/evidence-use-audit-rubric-2026-05-15.md` and is reported as a
+single-rater interpretive audit.
 
 ## 11. Planned Result Tables
 
